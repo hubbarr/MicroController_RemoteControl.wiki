@@ -11,6 +11,8 @@ Schematics for Arduino and Remote Controller
 
 ![](https://github.com/hubbarr/MicroController_RemoteControl/blob/master/IMG_2747.JPG)
 
+https://www.youtube.com/watch?v=g78fEnQIMiM
+
 ### Considerations
 * Using RC5 protocol
 * Using an external library IRremote.h to handle protocols
