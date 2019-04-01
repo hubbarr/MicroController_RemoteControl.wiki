@@ -16,5 +16,6 @@ https://www.youtube.com/watch?v=g78fEnQIMiM
 ### Considerations
 * Using RC5 protocol
 * Using an external library IRremote.h to handle protocols
+* Library and sample code can be found at http://www.righto.com/2009/08/multi-protocol-infrared-remote-library.html
 
 
